@@ -16,15 +16,12 @@
 1. 打开scheme选择器
 
 2. 选择build_libs, iOS Device这个scheme
-
 然后build for Debug, build for Profile, 编译debug和release两个版本
 
 3. 选择debug_ios
-
 然后build，run开始运行debug版本
 
 4. 或选择release_ios
-
 然后build，run开始运行release版本
 
 步骤自此，软件会被安装在你的设备上，但是运行会闪退。不用担心，这是因为我们还没有将必要资源上传到设备。
