@@ -7,8 +7,8 @@ github GIT: https://github.com/gameknife/gkEngine.git
 2. 运行 init_engine_res.bat ，建立引擎目录环境
 
 3. 从资源服务器获取depends.7z第三方依赖库和media.7z资源库
-depends.7z: http://pan.baidu.com/s/1i38C5ud
-media.7z: http://pan.baidu.com/s/1qWK90Jy
+depends.7z: [http://pan.baidu.com/s/1i38C5ud](http://pan.baidu.com/s/1i38C5ud)
+media.7z: [http://pan.baidu.com/s/1qWK90Jy](http://pan.baidu.com/s/1qWK90Jy)
 分别放置于code/thirdparty下和exec/media下
 
 4. 运行hand_make_env.bat，部署第三方依赖环境
