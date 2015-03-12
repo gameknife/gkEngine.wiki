@@ -31,4 +31,4 @@ step 5. Run hand_make_resource.bat，deal with the resources.
 
 # Pack
 1. When ready，you could run the bat file locate at [exec/tools/version_task/build_version_pc.bat] to pack your game for Windows.
-2. When pack done，you could find the package files at the folder [exec/builds].
+2. When pack done，you could find the package at the folder [exec/builds].
