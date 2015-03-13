@@ -1,6 +1,6 @@
-Welcome to the gkEngine wiki!
-
 ![placeholder](https://raw.githubusercontent.com/gameknife/gameknife.github.io/master/images/gkengine_logo.png "logo")
+
+## Welcome to the gkEngine wiki!
 
 Index:
 
