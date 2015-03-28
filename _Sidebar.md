@@ -2,6 +2,8 @@
 
 <br>
 
+[Home](https://github.com/gameknife/gkEngine/wiki)
+
 **GetStart**
 
 * [开发环境要求](https://github.com/gameknife/gkEngine/wiki/gkEngine%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82)
