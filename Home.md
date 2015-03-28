@@ -10,7 +10,7 @@
 
 接下来，开始进行windows主要开发平台的部署，[Windows平台快速上手指南](https://github.com/gameknife/gkEngine/wiki/Windows%E5%B9%B3%E5%8F%B0%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97)可指引一步一步走下来。直至编译，运行，打包成功。
 
-接下来，开始进行mac osx开发平台的部署，[ios/osx平台快速上手指南](https://github.com/gameknife/gkEngine/wiki/iOS%E5%B9%B3%E5%8F%B0%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97)可指引步骤。
+接下来，开始进行mac osx开发平台的部署，[ios/osx平台快速上手指南](https://github.com/gameknife/gkEngine/wiki/iOS-OSX%E5%B9%B3%E5%8F%B0%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97)可指引步骤。
 
 接下来，可以返回windows平台进行android开发环境的配置，[android平台快速上手指南]()可指引步骤。
 
