@@ -6,11 +6,10 @@
 <br>
 
 #### 开发环境部署
-如果有配置windows虚拟机，在虚拟机中pull工程，执行[windows快速上手指南](https://github.com/gameknife/gkEngine/wiki/Windows%E5%B9%B3%E5%8F%B0%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97)中的部署步骤即可。
-
-如果没有配置windows虚拟机，请在一台windows系统的计算机中按照部署步骤部署完毕，
-
-然后将部署完毕的repo直接拷贝到macosx系统中。(.git或.hg目录包含在内)
+首先，在终端Clone gkENGINE
+`clone https://github.com/gameknife/gkEngine.git`
+然后，执行auto\_make\_env.sh
+`sh auto\_make\_env.sh`
 
 <br>
 
