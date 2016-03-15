@@ -7,24 +7,13 @@ windows平台快速部署分为，部署，编译，运行，打包四个步骤�
 1. 从github / codeplex pull最新版本
 > **github GIT** | [https://github.com/gameknife/gkEngine.git](https://github.com/gameknife/gkEngine.git)
 
-1. 运行 init\_engine\_res.bat ，建立引擎目录环境
-
-1. 从资源服务器获取depends.7z第三方依赖库和media.7z资源库
-> **depends.7z** | [http://pan.baidu.com/s/1i38C5ud](http://pan.baidu.com/s/1i38C5ud)
-> 
-> **media.7z** | [http://pan.baidu.com/s/1qWK90Jy](http://pan.baidu.com/s/1qWK90Jy)
-> 
-> 分别放置于code/thirdparty下和exec/media下
-
-1. 运行hand\_make\_env.bat，部署第三方依赖环境
-
-1. 运行hand\_make\_resource.bat，部署和编译资源
+1. 运行 auto\_make\_env.bat ，根据指引，下载，建立引擎及用例环境
 
 ### 编译
 
 *编译gkENGINE*
 
-1. 通过code/engine/solution/gkENGINE_vc10.sln打开工程
+1. 通过code/gkENGINE_vc10.sln打开工程
 
 1. 选择Develop | Win32编译配置
 
