@@ -1,4 +1,4 @@
-<p font-family: MSYH>windows平台快速部署分为，部署，编译，运行，打包四个步骤。</p>
+<p style="font-family: Microsoft Yahei;">windows平台快速部署分为，部署，编译，运行，打包四个步骤。</p>
 
 ### 部署
 
