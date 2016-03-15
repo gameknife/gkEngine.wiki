@@ -7,9 +7,13 @@
 
 #### 开发环境部署
 首先，在终端Clone gkENGINE
+
 `clone https://github.com/gameknife/gkEngine.git`
+
 然后，执行auto\_make\_env.sh
+
 `sh auto\_make\_env.sh`
+
 
 <br>
 
